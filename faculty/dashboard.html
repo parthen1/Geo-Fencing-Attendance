@@ -739,11 +739,11 @@
           
           map = L.map('faculty-map', {
               zoomControl: false,
-              attributionControl: false,
               maxZoom: 24
           }).setView([lat, lng], 17);
 
-          L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+          L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+              attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
               maxZoom: 24,
               maxNativeZoom: 19
           }).addTo(map);
